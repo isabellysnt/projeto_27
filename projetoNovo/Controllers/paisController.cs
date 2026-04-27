@@ -1,0 +1,18 @@
+﻿using Microsoft.AspNetCore.Mvc;
+
+namespace projetoNovo.Controllers
+{
+    public class paisController : Controller
+    {
+        public IActionResult Index()
+        {
+            return View();
+        }
+        public IActionResult Detalhes()
+        {
+            return View();
+        }
+
+
+    }
+}
